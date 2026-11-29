@@ -1,10 +1,17 @@
 {
-  "versionCode": 161,
-  "versionName": "1.61",
-  "apk": "https://github.com/Fergie77/fergieland-releases/releases/download/the-pictures-161/the-pictures-1.61.apk",
-  "sha256": "f1ff95c65ff7cc94e8843631305607f324c10962192502450e3f5636702d256d",
-  "notes": "Skip intro is gone from the player: it didn't work consistently | Opening the app again after leaving with Back no longer crashes when a film starts",
+  "versionCode": 162,
+  "versionName": "1.62",
+  "apk": "https://github.com/Fergie77/fergieland-releases/releases/download/the-pictures-162/the-pictures-1.62.apk",
+  "sha256": "fd53728169f4759ed4e10271269d8445eb32398b8486c007d5e150a7b8b7ed83",
+  "notes": "Films with little words in their names, like Father of the Bride, find all their copies again, so the ones ready on Real-Debrid play",
   "changes": [
+    {
+      "versionCode": 162,
+      "versionName": "1.62",
+      "lines": [
+        "Films with little words in their names, like Father of the Bride, find all their copies again, so the ones ready on Real-Debrid play"
+      ]
+    },
     {
       "versionCode": 161,
       "versionName": "1.61",
