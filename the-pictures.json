@@ -1,10 +1,18 @@
 {
-  "versionCode": 159,
-  "versionName": "1.59",
-  "apk": "https://github.com/Fergie77/fergieland-releases/releases/download/the-pictures-159/the-pictures-1.59.apk",
-  "sha256": "e17cc463c1b92d5fe581da64176c35cde4add7d9a570597b9db124d2ba78dd30",
-  "notes": "The update's buttons come before its change list, which is kept to ten lines, so the remote can always reach Update",
+  "versionCode": 161,
+  "versionName": "1.61",
+  "apk": "https://github.com/Fergie77/fergieland-releases/releases/download/the-pictures-161/the-pictures-1.61.apk",
+  "sha256": "f1ff95c65ff7cc94e8843631305607f324c10962192502450e3f5636702d256d",
+  "notes": "Skip intro is gone from the player: it didn't work consistently | Opening the app again after leaving with Back no longer crashes when a film starts",
   "changes": [
+    {
+      "versionCode": 161,
+      "versionName": "1.61",
+      "lines": [
+        "Skip intro is gone from the player: it didn't work consistently",
+        "Opening the app again after leaving with Back no longer crashes when a film starts"
+      ]
+    },
     {
       "versionCode": 159,
       "versionName": "1.59",
