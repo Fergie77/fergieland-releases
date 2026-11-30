@@ -1,10 +1,17 @@
 {
-  "versionCode": 163,
-  "versionName": "1.63",
-  "apk": "https://github.com/Fergie77/fergieland-releases/releases/download/the-pictures-163/the-pictures-1.63.apk",
-  "sha256": "e2a757364d084b0e304daacff54e7a4b651e9d742b711f3f00543ac32e5fedf0",
-  "notes": "Put your Real-Debrid key in Settings \u203a Your sources: Torrentio and Comet are added with one press, and a new key moves them both",
+  "versionCode": 164,
+  "versionName": "1.64",
+  "apk": "https://github.com/Fergie77/fergieland-releases/releases/download/the-pictures-164/the-pictures-1.64.apk",
+  "sha256": "f6bbe0d869c3b0eb5b9fb0afc233afaaacd488e828a3de2baf20f88bbca65009",
+  "notes": "Settings is easier with the remote: Right from the list goes straight into the page, and Down from the Real-Debrid key box goes to Keep it",
   "changes": [
+    {
+      "versionCode": 164,
+      "versionName": "1.64",
+      "lines": [
+        "Settings is easier with the remote: Right from the list goes straight into the page, and Down from the Real-Debrid key box goes to Keep it"
+      ]
+    },
     {
       "versionCode": 163,
       "versionName": "1.63",
