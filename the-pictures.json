@@ -1,10 +1,17 @@
 {
-  "versionCode": 162,
-  "versionName": "1.62",
-  "apk": "https://github.com/Fergie77/fergieland-releases/releases/download/the-pictures-162/the-pictures-1.62.apk",
-  "sha256": "fd53728169f4759ed4e10271269d8445eb32398b8486c007d5e150a7b8b7ed83",
-  "notes": "Films with little words in their names, like Father of the Bride, find all their copies again, so the ones ready on Real-Debrid play",
+  "versionCode": 163,
+  "versionName": "1.63",
+  "apk": "https://github.com/Fergie77/fergieland-releases/releases/download/the-pictures-163/the-pictures-1.63.apk",
+  "sha256": "e2a757364d084b0e304daacff54e7a4b651e9d742b711f3f00543ac32e5fedf0",
+  "notes": "Put your Real-Debrid key in Settings \u203a Your sources: Torrentio and Comet are added with one press, and a new key moves them both",
   "changes": [
+    {
+      "versionCode": 163,
+      "versionName": "1.63",
+      "lines": [
+        "Put your Real-Debrid key in Settings \u203a Your sources: Torrentio and Comet are added with one press, and a new key moves them both"
+      ]
+    },
     {
       "versionCode": 162,
       "versionName": "1.62",
